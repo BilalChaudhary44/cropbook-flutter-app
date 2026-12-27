@@ -25,6 +25,20 @@ dark mode, and works **100% offline** with all data stored on the phone.
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/dashboard.jpg" width="220" alt="CropBook dashboard with season profit">
+  <img src="docs/screenshots/fields.jpg" width="220" alt="My Fields list">
+  <img src="docs/screenshots/field-detail.jpg" width="220" alt="Field detail and crop timeline">
+  <img src="docs/screenshots/ai-leaf-scan.jpg" width="220" alt="AI Leaf Scan">
+</p>
+<p align="center">
+  <img src="docs/screenshots/profit-loss.jpg" width="220" alt="Profit and loss report">
+  <img src="docs/screenshots/urdu-dashboard.jpg" width="220" alt="Urdu right-to-left dashboard">
+  <img src="docs/screenshots/more.jpg" width="220" alt="More tools and records">
+</p>
+
 ## Features
 
 | Module | What it does |
