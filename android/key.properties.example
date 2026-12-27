@@ -1,0 +1,14 @@
+# Copy this file to android/key.properties and fill in your real values.
+# Do NOT commit android/key.properties (it is gitignored).
+#
+# Generate the keystore first (run from the android/ folder):
+#
+#   keytool -genkey -v -keystore cropbook-release.jks -keyalg RSA ^
+#     -keysize 2048 -validity 10000 -alias cropbook
+#
+# Then set storeFile to the .jks path (relative to android/app/).
+
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=cropbook
+storeFile=../../cropbook-release.jks

@@ -1,0 +1,36 @@
+{
+  "auth": {
+    "providers": {
+      "emailPassword": true
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "public": "web",
+    "ignore": [
+      "firebase.json",
+      "**/node_modules/**"
+    ]
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "cropbook-f63d6",
+          "appId": "1:58028027791:android:d35f156bfd2ed7074865fa",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "cropbook-f63d6",
+          "configurations": {
+            "android": "1:58028027791:android:d35f156bfd2ed7074865fa"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+name: cropbook
+description: Smart Farm Management App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Localization (English + Urdu with RTL)
+  flutter_localizations:
+    sdk: flutter
+
+  # UI & icons
+  cupertino_icons: ^1.0.6
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # Local storage
+  shared_preferences: ^2.2.3
+
+  # Password/PIN hashing (salted SHA-256)
+  crypto: ^3.0.6
+
+  # File system + image picker
+  path_provider: ^2.1.4
+  image_picker: ^1.1.2
+
+  # Weather (live data — no API key)
+  http: ^1.2.2
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+
+  # Charts
+  fl_chart: ^0.69.0
+
+  # PDF report export (offline generation + preview/share/print)
+  pdf: ^3.11.1
+  printing: ^5.13.1
+
+  # Optional free map (OpenStreetMap — no API key)
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # Date formatting
+  intl: ^0.20.2
+
+  # Notifications (weather alerts)
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+
+  # AI Leaf Scan (on-device disease detection)
+  tflite_flutter: ^0.11.0
+  image: ^4.2.0
+  firebase_core: ^5.1.0
+  firebase_auth: ^7.0.1
+  cloud_firestore: 7.1.0
+  google_sign_in: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+  # Generates the Play Store / home-screen app icons from assets/cropbook_logo.png
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/models/

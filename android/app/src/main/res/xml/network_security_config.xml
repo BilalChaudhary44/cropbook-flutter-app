@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AMIS Punjab (amis.pk) is the free government source of daily mandi prices and
+  is served over HTTP only. Allow cleartext traffic for that one domain; every
+  other host keeps the secure default.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">amis.pk</domain>
+        <domain includeSubdomains="true">www.amis.pk</domain>
+    </domain-config>
+</network-security-config>

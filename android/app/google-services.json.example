@@ -1,0 +1,3 @@
+{
+  "_comment": "Copy your real google-services.json from the Firebase console into android/app/. It is gitignored on purpose."
+}

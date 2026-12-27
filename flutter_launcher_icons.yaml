@@ -1,0 +1,23 @@
+# Generates every app icon size from the master logo.
+# First run:  dart run tool/generate_logo_assets.dart   (prepares square/padded sources)
+# Then run:   dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/cropbook_logo_icon.png"
+  remove_alpha_ios: true
+
+  # Adaptive icon (Android 8+ / Play Store): white background + logo as
+  # foreground with a 16% runtime inset, so the artwork sits inside the
+  # 66dp/108dp safe-zone circle under every launcher mask.
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/cropbook_logo_icon.png"
+  # Alpha silhouette (white removed) so Android 13 themed icons tint it.
+  adaptive_icon_monochrome: "assets/cropbook_logo_monochrome.png"
+
+  # Web favicon + PWA icons
+  web:
+    generate: true
+    image_path: "assets/cropbook_logo_icon.png"
+    background: "#FFFFFF"
+    theme_color: "#2E7D32"
